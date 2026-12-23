@@ -14,9 +14,9 @@
       "discord": "mrak_x"
     }
   ],
-  "version": "9.5.3.1",
+  "version": "10.0.0",
   "compatibility": {
-    "minimum": "13",
+    "minimum": "14",
     "verified": "14",
     "maximum": "14"
   },
@@ -27,22 +27,38 @@
       {
         "id": "ru-ru",
         "type": "module",
-        "manifest": "https://github.com/phenomen/foundry-vtt-ru/releases/download/latest/module.json"
+        "manifest": "https://github.com/phenomen/foundry-vtt-ru/releases/download/release-v14/module.json",
+        "compatibility": {
+          "minimum": "14.371.2",
+          "verified": "14.371.2"
+        }
       },
       {
         "id": "babele",
-        "type": "module"
+        "type": "module",
+        "compatibility": {
+          "minimum": "2.9.1",
+          "verified": "2.9.1"
+        }
       },
       {
         "id": "lib-wrapper",
-        "type": "module"
+        "type": "module",
+        "compatibility": {
+          "minimum": "1.13.5.1",
+          "verified": "1.13.5.1"
+        }
       }
     ],
     "systems": [
       {
         "id": "wfrp4e",
         "type": "system",
-        "manifest": "https://github.com/moo-man/WFRP4e-FoundryVTT/releases/latest/download/system.json"
+        "manifest": "https://github.com/moo-man/WFRP4e-FoundryVTT/releases/latest/download/system.json",
+        "compatibility": {
+          "minimum": "10.2.1",
+          "verified": "10.2.1"
+        }
       }
     ]
   },

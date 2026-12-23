@@ -1,6 +1,7 @@
 import {
+  duplicateItemIds,
+  translatedBlightSeverity,
   translatedCareerClass,
-  translatedDuration,
   translatedExceptions,
   translatedGender,
   translatedGods,
@@ -11,10 +12,17 @@ import {
   translatedSpellDuration,
   translatedSpellRange,
   translatedSpellTarget,
+  translatedSymptomSeverity,
   translatedTalentSpec,
 } from "./data.js";
 
-import { parseParentheses, setupBabele, translateList, translateValue } from "./util.js";
+import {
+  localizeSymptomSeverity,
+  parseParentheses,
+  setupBabele,
+  translateList,
+  translateValue,
+} from "./util.js";
 
 export async function initTranslation() {
   const isForienArmouryActive = game.modules.get("forien-armoury")?.active;
@@ -43,13 +51,6 @@ export async function initTranslation() {
           return;
         }
         return translateEffects(effects);
-      },
-
-      convertDuration: (duration) => {
-        if (!duration) {
-          return;
-        }
-        return translateValue(duration, translatedDuration);
       },
 
       convertHitLocation: (hitLocation) => {
@@ -99,6 +100,15 @@ export async function initTranslation() {
           return;
         }
         return translateValue(careerClass, translatedCareerClass);
+      },
+
+      // Babele 2.9+ rejects arrays in plain path mappings, so career trappings need a converter.
+      // Career templates store an object here and have no translation, they are left as is.
+      convertTrappings: (trappings, translation) => {
+        if (!Array.isArray(trappings) || !Array.isArray(translation)) {
+          return;
+        }
+        return translation;
       },
 
       convertCareerSkills: (list) => {
@@ -152,6 +162,10 @@ export async function initTranslation() {
         return translateValue(careerClass, translatedCareerClass);
       },
 
+      // Tokens named after their actor follow its translated name. Other names need their own translation.
+      convertTokenName: (value, translation, data, _compendium, translations) =>
+        translation ?? ((value === data.name && translations?.name) || value),
+
       convertActorItems: (items) => {
         if (!items) {
           return;
@@ -164,48 +178,58 @@ export async function initTranslation() {
           }
 
           switch (type) {
-            case "skill":
+            case "skill": {
               return translateSkill(item);
+            }
             case "trait":
-            case "talent":
+            case "talent": {
               return translateTrait(item);
+            }
             case "spell":
-            case "prayer":
+            case "prayer": {
               return translateSpell(item);
-            case "career":
+            }
+            case "career": {
               return translateCareer(item);
+            }
             case "trapping":
             case "weapon":
             case "armour":
             case "container":
             case "money":
+            case "ammunition":
+            case "mutation":
+            case "psychology":
+            case "critical":
+            case "injury":
+            case "disease": {
               return translateTrapping(item);
-            default:
+            }
+            default: {
               return item;
+            }
           }
         });
       },
 
       convertTableResults: (results, translations) =>
         results.map((data) => {
-          if (!translations) {
-            return data;
-          }
-
           const translation =
-            translations[data._id] ||
-            translations[data.name] ||
-            translations[`${data.range[0]}-${data.range[1]}`];
+            translations?.[data._id] ||
+            translations?.[data.name] ||
+            translations?.[`${data.range[0]}-${data.range[1]}`];
 
           if (!translation) {
-            return data;
+            return translateLinkedResult(data);
           }
 
           if (typeof translation === "string") {
-            return foundry.utils.mergeObject(data, {
-              description: translation,
-              translated: true,
-            });
+            // Plain strings translate the only text a result has. For linked results it is the name.
+            if (data.documentUuid) {
+              return translateLinkedResult(data, translation);
+            }
+            const field = data.name && !data.description ? "name" : "description";
+            return foundry.utils.mergeObject(data, { [field]: translation, translated: true });
           }
 
           return foundry.utils.mergeObject(data, {
@@ -218,18 +242,39 @@ export async function initTranslation() {
   }
 }
 
+// Results linked to a compendium document take the translated name of that document.
+function translateLinkedResult(data, fallbackName) {
+  const [, scope, packName, ...path] = data.documentUuid?.split(".") ?? [];
+
+  if (!data.documentUuid?.startsWith("Compendium.") || path.length === 0) {
+    return fallbackName ? foundry.utils.mergeObject(data, { name: fallbackName }) : data;
+  }
+
+  const document = { _id: path.at(-1), name: data.name };
+  const translation = game.babele.translate(`${scope}.${packName}`, document, true);
+  // An entry that still holds the English name must not hide a translated fallback.
+  const name =
+    translation?.name && translation.name !== data.name ? translation.name : fallbackName;
+
+  return name ? foundry.utils.mergeObject(data, { name }) : data;
+}
+
 function translateDocument(name, type, pack, specs, itemData) {
-  const lookupData = itemData || { name, type };
-  let translation = game.babele.translate(pack, lookupData, true);
+  const lookup = (itemName) => {
+    const _id = duplicateItemIds[`${type}:${itemName}`];
+    const data = { ...(itemData ?? { type }), name: itemName, ...(_id && { _id }) };
+    const { _id: _, ...result } = game.babele.translate(pack, data, true) ?? {};
+    return result;
+  };
+  let translation = lookup(name);
 
   if (translation?.name) {
     return translation;
   }
 
   const words = parseParentheses(name);
-  const fallbackData = itemData ? { ...itemData, name: words.main } : { name: words.main, type };
 
-  translation = game.babele.translate(pack, fallbackData, true);
+  translation = lookup(words.main);
 
   if (translation?.name) {
     translation.name =
@@ -394,10 +439,19 @@ function translateSpell(item) {
 }
 
 function translateTrapping(item) {
-  const packs = game.wfrp4e.tags.getPacksWithTag(
-    ["trapping"],
-    ["weapon", "armour", "container", "money"],
-  );
+  const packs = game.wfrp4e.tags.getPacksWithTag([
+    "trapping",
+    "weapon",
+    "armour",
+    "container",
+    "money",
+    "ammunition",
+    "mutation",
+    "psychology",
+    "critical",
+    "injury",
+    "disease",
+  ]);
 
   let translation;
 
@@ -486,7 +540,34 @@ function translateEffects(effects) {
   return effects;
 }
 
+// Symptom effects are named like "Fever (Severe)".
+function translateSymptom(effect) {
+  const [, symptom, severity] = effect.name.match(/^([^(]+?)\s*(?:\((.+)\)\.?)?$/) ?? [];
+
+  if (!symptom) {
+    return effect;
+  }
+
+  const name = game.i18n.localize(symptom);
+
+  if (severity) {
+    const translated =
+      (symptom === "Blight" && translatedBlightSeverity[severity]) ||
+      translatedSymptomSeverity[severity] ||
+      severity;
+    effect.name = `${name} (${translated})`;
+  } else {
+    effect.name = name;
+  }
+
+  return localizeSymptomSeverity(effect);
+}
+
 function translateEffect(item) {
+  if (item.flags?.wfrp4e?.symptom) {
+    return translateSymptom(item);
+  }
+
   const packs = game.wfrp4e.tags.getPacksWithTag(["trait", "talent", "spell"]);
 
   let translation;

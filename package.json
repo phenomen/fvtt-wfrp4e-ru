@@ -5,13 +5,16 @@
   "scripts": {
     "build": "bun scripts/build.js",
     "fetch-scripts": "bun scripts/fetch-scripts.js",
+    "translate:extract": "bun scripts/translate.js extract",
+    "translate:apply": "bun scripts/translate.js apply",
     "format": "bun fmt",
     "lint": "bun lint",
     "fix": "bun fmt && bun lint --fix",
     "prepare": "bun scripts/install-hooks.js"
   },
   "devDependencies": {
-    "@types/bun": "latest"
+    "@types/bun": "latest",
+    "classic-level": "^3.0.0"
   },
   "peerDependencies": {
     "typescript": "^7"

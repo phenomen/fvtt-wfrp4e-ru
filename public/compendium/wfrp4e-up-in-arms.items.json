@@ -220,7 +220,7 @@
     },
     "Scrap and Powder": {
       "name": "Железные обрезки и порох",
-      "description": "<p>Обрезками называют куски старых гвоздей, подков, наконечников стрел и других кусочков острого материала, которые можно извлечь из кучи железных отходов. Атаки, совершённые с использованием этого боеприпаса, получают черту @UUID[Compendium.wfrp4e-core.traits.V0c3qBU1CMm8bmsW]{заразный}.</p>"
+      "description": "<p>Обрезками называют куски старых гвоздей, подков, наконечников стрел и других кусочков острого материала, которые можно извлечь из кучи железных отходов. Атаки, совершённые с использованием этого боеприпаса, получают черту @UUID[Compendium.wfrp4e-core.items.Item.V0c3qBU1CMm8bmsW]{заразный}.</p>"
     },
     "Warrior Priest": {
       "name": "Жрец-воин",
@@ -600,7 +600,7 @@
     },
     "Jarred Arm": {
       "name": "Онемение руки",
-      "description": "<p>Рука немеет от удара. Персонаж роняет всё, что держал в этой руке, делая руку бесполезной на [[/r 1d10]] - Рейтинг Выносливости ходов (минимум 1). На это время считайте руку потерянной. (смотри @UUID[Compendium.wfrp4e-core.journal-entries.NS3YGlJQxwTggjRX.JournalEntryPage.WCivInLZrqEtZzF4#amputated-parts]{ампутация руки}).</p>"
+      "description": "<p>Рука немеет от удара. Персонаж роняет всё, что держал в этой руке, делая руку бесполезной на [[/r 1d10]] - Рейтинг Выносливости ходов (минимум 1). На это время считайте руку потерянной. (смотри @UUID[Compendium.wfrp4e-core.journals.JournalEntry.NS3YGlJQxwTggjRX.JournalEntryPage.WCivInLZrqEtZzF4#amputated-parts]{ампутация руки}).</p>"
     },
     "Seasoned Scavenger": {
       "name": "Опытный маркитант",
@@ -610,7 +610,7 @@
     },
     "In Good Order": {
       "name": "Организованные порядки",
-      "description": "<p>В безнадёжной ситуации персонаж молится о том, чтобы союзные войска не страдали от разгрома. Пока действует чудо, любые союзники могут выйти из боя, не позволяя врагу получить преимущество или совершить свободную атаку по @UUID[Compendium.wfrp4e-core.journal-entries.NS3YGlJQxwTggjRX.JournalEntryPage.bdfiyhEYtKs7irqc#fleeing]{выходящим из боя}).</p>"
+      "description": "<p>В безнадёжной ситуации персонаж молится о том, чтобы союзные войска не страдали от разгрома. Пока действует чудо, любые союзники могут выйти из боя, не позволяя врагу получить преимущество или совершить свободную атаку по @UUID[Compendium.wfrp4e-core.journals.JournalEntry.NS3YGlJQxwTggjRX.JournalEntryPage.bdfiyhEYtKs7irqc#fleeing]{выходящим из боя}).</p>"
     },
     "Squire": {
       "name": "Оруженосец",
@@ -748,7 +748,7 @@
     },
     "Shieldmaiden's Devotion": {
       "name": "Преданность Воительницы",
-      "description": "<p>Ваши пропетые молитвы наполняют сердца верующих бестрашием ее храбрейших Воительниц. Все мирмидийцы в радиусе действия получают талант @UUID[Compendium.wfrp4e-core.talents.8pVzgPkgWpTJvfhG]{бесстрашие (враг)}. Этот <em>враг</em> может быть как определенная личность, так и вид в целом.</p>"
+      "description": "<p>Ваши пропетые молитвы наполняют сердца верующих бестрашием ее храбрейших Воительниц. Все мирмидийцы в радиусе действия получают талант @UUID[Compendium.wfrp4e-core.items.Item.8pVzgPkgWpTJvfhG]{бесстрашие (враг)}. Этот <em>враг</em> может быть как определенная личность, так и вид в целом.</p>"
     },
     "Stubbed Toe": {
       "name": "Ушиб пальца",
@@ -993,11 +993,11 @@
     },
     "Animal Carcass": {
       "name": "Туша животного",
-      "description": "<p>Туша животного наносит урон +4 всем находящимся в зоне Взрыв 3. Кроме того каждая цель в зоне Взрыв 20 должна пройти <strong>элементарную (+60) проверку стойкости</strong> или получить @UUID[Compendium.wfrp4e-core.diseases.kKccDTGzWzSXCBOb]{нагноение}.</p>"
+      "description": "<p>Туша животного наносит урон +4 всем находящимся в зоне Взрыв 3. Кроме того каждая цель в зоне Взрыв 20 должна пройти <strong>элементарную (+60) проверку стойкости</strong> или получить @UUID[Compendium.wfrp4e-core.items.Item.kKccDTGzWzSXCBOb]{нагноение}.</p>"
     },
     "Sealskin": {
       "name": "Тюленья шкура",
-      "description": "<p>Плащ из тюленьей кожи защитит от самой ненастной погоды. Этим клянутся рыбаки Моря Когтей. Чем дальше от берега, тем меньше вероятность того, что подобные плащи будут сделаны из натуральной тюленьей кожи, но схожие меховые вариации в том же стиле справляются почти так же хорошо. Обычно к ним прилагаются соответствующие рукавицы, которые отлично согревают руки, но делают ловкие движения невозможными. Хороший плащ из тюленьей кожи может дать бонус к сопротивлению @UUID[Compendium.wfrp4e-core.journal-entries.NS3YGlJQxwTggjRX.JournalEntryPage.WCivInLZrqEtZzF4#exposure]{холоду}.</p>"
+      "description": "<p>Плащ из тюленьей кожи защитит от самой ненастной погоды. Этим клянутся рыбаки Моря Когтей. Чем дальше от берега, тем меньше вероятность того, что подобные плащи будут сделаны из натуральной тюленьей кожи, но схожие меховые вариации в том же стиле справляются почти так же хорошо. Обычно к ним прилагаются соответствующие рукавицы, которые отлично согревают руки, но делают ловкие движения невозможными. Хороший плащ из тюленьей кожи может дать бонус к сопротивлению @UUID[Compendium.wfrp4e-core.journals.JournalEntry.NS3YGlJQxwTggjRX.JournalEntryPage.WCivInLZrqEtZzF4#exposure]{холоду}.</p>"
     },
     "Bright Spark": {
       "name": "Умник",
@@ -1073,6 +1073,26 @@
     "Rattling Blow": {
       "name": "Rattling Blow",
       "description": "<p>The blow floods your vision with spots and flashing lights. Gain 1 @Condition[Stunned] Condition.</p>"
+    },
+    "2hdBYV1uH62i4csv": {
+      "name": "Бомба",
+      "description": "<blockquote class=\"foundry-note\"><p>Этот предмет предназначен для использования в качестве боеприпаса для @UUID[JournalEntry.l0NZFxzG4t0GoIFu.JournalEntryPage.Y4IiuJnk1S466SLx#siege-weapons]{осадного} оружия. Для метательного оружия используйте @UUID[Compendium.wfrp4e-core.items.X8WFQf0HB9yXKjdD]{бомбу}, для порохового и инженерного оружия используйте @UUID[Compendium.wfrp4e-up-in-arms.items.A9QGISjhQq3w9uhK]{бомбу}</p></blockquote>"
+    },
+    "TLx7hxFsMrlI5cUs": {
+      "name": "Оруженосец",
+      "description": "<p>@UUID[Compendium.wfrp4e-up-in-arms.journals.Ub8PlkaAIWPxX2AH.JournalEntryPage.TpwhRuvLbZT8gpQr]{Вольный рыцарь}</p>",
+      "careerGroup": "Вольный рыцарь",
+      "trappings": [
+        "Кожаная куртка",
+        "Кольчужная рубаха",
+        "Верховая лошадь с седлом и сбруей",
+        "Щит",
+        "Инструменты конюха"
+      ]
+    },
+    "MQV1cMMZQZnyzZx2": {
+      "name": "Зажигательная бомба",
+      "description": "<blockquote class=\"foundry-note\"><p>Этот предмет предназначен для использования в качестве боеприпаса для @UUID[JournalEntry.l0NZFxzG4t0GoIFu.JournalEntryPage.Y4IiuJnk1S466SLx#siege-weapons]{осадного} оружия. Для метательного, порохового и инженерного оружия используйте @UUID[Compendium.wfrp4e-core.items.vI0oorwbZdlszudf]{зажигательную бомбу}</p><p>Для использования с @UUID[Compendium.wfrp4e-up-in-arms.items.d2LzU8hNCH97njsK]{мортирами} измените тип боеприпаса на <strong>Пороховое и инженерное</strong></p></blockquote>"
     }
   }
 }

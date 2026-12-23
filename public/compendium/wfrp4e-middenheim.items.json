@@ -36,11 +36,15 @@
     },
     "Spotted Green Brain Pox": {
       "name": "Пятнистая зелёная мозговая оспа",
-      "description": "<p>Эта ужасная болезнь превращает страдающих от нее в безумных маньяков, готовых кусать, царапать и рвать любого, кто попадётся им на пути. Сама болезнь распространяется через причинение увечий, поэтому чем больше насилия совершат носители, тем шире распространится болезнь.</p>"
+      "description": "<p>Эта ужасная болезнь превращает страдающих от нее в безумных маньяков, готовых кусать, царапать и рвать любого, кто попадётся им на пути. Сама болезнь распространяется через причинение увечий, поэтому чем больше насилия совершат носители, тем шире распространится болезнь.</p>",
+      "contraction": "При провале проверки стойкости (+40) после битвы, в которой персонаж был ранен носителем болезни.",
+      "symptoms": "Бубоны, Осложнения (+20), Судороги, Сыпь, Убийственная ярость"
     },
     "Survivor": {
       "name": "Выживший",
-      "description": "<p>@Compendium[wfrp4e-middenheim.middenheim-journals.GkT1arSV9rYhYvrG]{Волчий родич}</p>"
+      "description": "<p>@Compendium[wfrp4e-middenheim.middenheim-journals.GkT1arSV9rYhYvrG]{Волчий родич}</p>",
+      "careerGroup": "Волчий родич",
+      "trappings": ["Ручное оружие", "Одежда, что на вас"]
     },
     "Sword of Fear": {
       "name": "Меч Страха",
@@ -48,15 +52,21 @@
     },
     "Wolf Brother": {
       "name": "Волчий брат",
-      "description": "<p>@Compendium[wfrp4e-middenheim.middenheim-journals.GkT1arSV9rYhYvrG]{Волчий родич}</p>"
+      "description": "<p>@Compendium[wfrp4e-middenheim.middenheim-journals.GkT1arSV9rYhYvrG]{Волчий родич}</p>",
+      "careerGroup": "Волчий родич",
+      "trappings": ["Ручное оружие", "Одежда, что на вас", "Уважение других Волчьих родичей"]
     },
     "Wolf Club": {
       "name": "Член стаи",
-      "description": "<p>@Compendium[wfrp4e-middenheim.middenheim-journals.GkT1arSV9rYhYvrG]{Волчий родич}</p>"
+      "description": "<p>@Compendium[wfrp4e-middenheim.middenheim-journals.GkT1arSV9rYhYvrG]{Волчий родич}</p>",
+      "careerGroup": "Волчий родич",
+      "trappings": ["Ручное оружие", "Одежда, что на вас"]
     },
     "Wolf Kin": {
       "name": "Волчий родич",
-      "description": "<p>@Compendium[wfrp4e-middenheim.middenheim-journals.GkT1arSV9rYhYvrG]{Волчий родич}</p>"
+      "description": "<p>@Compendium[wfrp4e-middenheim.middenheim-journals.GkT1arSV9rYhYvrG]{Волчий родич}</p>",
+      "careerGroup": "Волчий родич",
+      "trappings": ["Ручное оружие", "Одежда, что на вас"]
     }
   }
 }

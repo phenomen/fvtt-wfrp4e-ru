@@ -377,14 +377,6 @@ export const translatedTalentSpec = {
   "Wreckers": "побережники",
 };
 
-export const translatedDuration = {
-  seconds: "секунд",
-  minutes: "минут",
-  hours: "часов",
-  days: "дней",
-  weeks: "недель",
-};
-
 export const translatedHitLocation = {
   Arm: "Рука",
   Body: "Торс",
@@ -508,6 +500,9 @@ export const translatedSpellRange = {
   "24 yds": "24 ярда",
   "36 yds": "36 ярдов",
   "Fellowship Yards": "Харизма ярдов",
+  "Fellowship miles": "Харизма миль",
+  "Strength Bonus yards": "Рейтинг силы ярдов",
+  "Initiative Bonus yards": "Рейтинг инициативы ярдов",
 };
 
 export const translatedSpellTarget = {
@@ -537,14 +532,14 @@ export const translatedSpellTarget = {
   "special": "особая",
   "1 object of 1 Encumbrance": "1 объект не более 1 Вес",
   "Willpower Bonus yards": "Рейтинг силы воли ярдов",
-  "Fellowship Bonus": "Рейтинг харизмы ярдов",
+  "Fellowship Bonus": "Рейтинг харизмы",
   "Fellowship Bonus yards": "Рейтинг харизмы ярдов",
   "Initiative Bonus yards": "Рейтинг инициативы ярдов",
   "Initiative yards": "Инициатива ярдов",
   "2 * Willpower Bonus yards": "2 * Рейтинг силы воли ярдов",
   "4 * AoE (Willpower Bonus yards)": "4 * Область воздействия (Рейтинг силы воли ярдов)",
   "Willpower yards": "Сила воли ярдов",
-  "Intelligence Bonus allies": "Рейтинг интеллекта ярдов",
+  "Intelligence Bonus allies": "Рейтинг интеллекта союзников",
   "8 yards": "8 ярдов",
   "Fellowship Bonus allies": "Рейтинг харизмы союзников",
   "Fellowship yards": "Харизма ярдов",
@@ -552,6 +547,9 @@ export const translatedSpellTarget = {
   "Any ally": "Любой союзник",
   "See text": "смотри текст",
   "Fellowship Bonus Yards": "Рейтинг харизмы ярдов",
+  "Willpower Bonus Yards": "Рейтинг силы воли ярдов",
+  "Fellowship Bonus Goblins": "Рейтинг харизмы гоблинов",
+  "WIllpower yards": "Сила воли ярдов",
 };
 
 export const translatedSpellDuration = {
@@ -565,7 +563,7 @@ export const translatedSpellDuration = {
   "Willpower Bonus Days": "Рейтинг силы воли дней",
   "Willpower Bonus hours": "Рейтинг силы воли часов",
   "Toughness Bonus hours": "Рейтинг выносливости часов",
-  "Toughness Bonus minutes": "Рейтинг выносливости часов",
+  "Toughness Bonus minutes": "Рейтинг выносливости минут",
   "Willpower minutes": "Сила воли минут",
   "Willpower Minutes": "Сила воли минут",
   "Willpower Bonus minutes": "Рейтинг силы воли минут",
@@ -574,7 +572,7 @@ export const translatedSpellDuration = {
   "1 Round": "1 раунд",
   "1 round": "1 раунд",
   "3 rounds": "3 раунда",
-  "6 rounds": "6 раунда",
+  "6 rounds": "6 раундов",
   "Initiative Bonus Rounds": "Рейтинг инициативы раундов",
   "Initiative Bonus rounds": "Рейтинг инициативы раундов",
   "Intelligence minutes": "Интеллект минут",
@@ -595,7 +593,7 @@ export const translatedSpellDuration = {
   "2 * Willpower Bonus rounds": "2 * Рейтинг силы воли раундов",
   "Willpower * 1d10 minutes": "Сила воли * 1d10 минут",
   "1d10 hours": "1d10 часов",
-  "Willpower Bonus years": "Сила воли лет",
+  "Willpower Bonus years": "Рейтинг силы воли лет",
   "6 Rounds": "6 раундов",
   "Fellowship Bonus Rounds": "Рейтинг харизмы раундов",
   "1 Hour": "1 час",
@@ -607,6 +605,13 @@ export const translatedSpellDuration = {
   "4 Rounds": "4 раунда",
   "3 Rounds": "3 раунда",
   "Immediate": "Мгновенно",
+  "WIllpower Bonus Rounds": "Рейтинг силы воли раундов",
+  "Intelligence Bonus Rounds": "Рейтинг интеллекта раундов",
+  "Initiative Bonus days": "Рейтинг инициативы дней",
+  "Willpower Bonus yards": "Рейтинг силы воли ярдов",
+  "Until sunrise": "до рассвета",
+  "Varies": "варьируется",
+  "Target's Intelligence Bonus Rounds": "Рейтинг интеллекта цели раундов",
 };
 
 export const translatedSpellDamage = {
@@ -639,4 +644,42 @@ export const translatedExceptions = {
   "Trade (Engineer)": "Ремесло (инженер)",
   "Trade (Engineering)": "Ремесло (инженер)",
   "Ward": "Оберег",
+};
+
+// Difficulties must match DIFFICULTYNAME.*, the system looks them up for lingering diseases.
+export const translatedSymptomSeverity = {
+  "Easy": "Лёгкая",
+  "Average": "Заурядная",
+  "Challenging": "Серьезная",
+  "Moderate": "сильный",
+  "Severe": "очень сильный",
+  "face and head": "лицо и голова",
+};
+
+export const translatedBlightSeverity = {
+  Moderate: "вероятный",
+};
+
+// Core items that share their English name with an item of another type, so a lookup by name is ambiguous.
+export const duplicateItemIds = {
+  "ammunition:Bolt": "kFROfGFdExfyJTg9",
+  "spell:Bolt": "QmjYLCaEn3YKHxdv",
+  "spell:Breath": "cfvdViThaoOHyuSk",
+  "trait:Breath": "uqGxFOEqeurwkAO3",
+  "spell:Corrosive Blood": "qgWy2MsylxyyIm6V",
+  "trait:Dark Vision": "JQa5DLnTs2SEzRrc",
+  "weapon:Dart": "ddXgrDWZXSM3nXaf",
+  "trait:Distracting": "MVI0lXcg6vvtooAF",
+  "talent:Flagellant": "Gs10qhA4CDmZyb1g",
+  "spell:Flight": "9wmmln3DunIqGXM2",
+  "trait:Hardy": "HbrwGhUl0ZXz4kLA",
+  "prayer:Inspiring": "ezVl3vFWTwHfNXL3",
+  "trait:Magic Resistance": "yrkI7ATjqLPDTFmZ",
+  "talent:Night Vision": "x0WMGwuQzReXcQrs",
+  "career:Pilot": "PIPU1glIR4jx1Z2E",
+  "spell:Regenerate": "4NQUrs2PUNpYxlWs",
+  "prayer:Sea Legs": "VUyCJ5LRPkuC5iZx",
+  "trait:Tracker": "ClOlztW6hH8rslbp",
+  "career:Trapper": "LYBKDZ0AhutYewfD",
+  "trait:Ward": "Bvd2aZ0gQUXHfCTh",
 };

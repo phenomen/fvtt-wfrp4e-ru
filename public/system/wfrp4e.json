@@ -229,7 +229,9 @@
 
     "HouseRules": "Домашние правила",
     "HouseRulesLabel": "Настроить домашние правила",
-    "HouseRulesHint": "Настройки неофициальных модификаций правил"
+    "HouseRulesHint": "Настройки неофициальных модификаций правил",
+    "EditionManagerLabel": "Менеджер редакций",
+    "EditionManagerHint": "Настроить правила игры."
   },
 
   "MOO.Prone": "<br><br><b>Moo's House Rule</b>: You are considered one range band farther away when determining ranged attacks.",
@@ -2057,6 +2059,11 @@
                 "hint": "Порог нагрузки веса по умолчанию равен РС+РВ"
               }
             }
+          },
+          "status": {
+            "momentum": {
+              "label": "Импульс"
+            }
           }
         }
       },
@@ -2445,37 +2452,27 @@
           "category": {
             "label": "Категория"
           },
-          "rollable": {
-            "value": {
-              "label": "Бросок"
-            },
-            "damage": {
-              "label": "Наносит урон"
-            },
-            "skill": {
-              "label": "Навык"
-            },
-            "rollCharacteristic": {
-              "label": "Пробросить характеристики"
-            },
-            "bonusCharacteristic": {
-              "label": "Рейтинг характеристики"
-            },
-            "dice": {
-              "label": "Бросок кости"
-            },
-            "defaultDifficulty": {
-              "label": "Сложность"
-            },
-            "SL": {
-              "label": "Добавить УУ"
-            },
-            "attackType": {
-              "label": "Тип атаки"
-            }
-          },
           "specification.value": {
             "label": "Специализация"
+          },
+          "attack": {
+            "type": {
+              "label": "Атака"
+            },
+            "damage": {
+              "value": {
+                "label": "Урон"
+              },
+              "characteristic": {
+                "label": "+Характеристика"
+              },
+              "SL": {
+                "label": "+УУ"
+              },
+              "dice": {
+                "label": "+Формула броска"
+              }
+            }
           }
         }
       },
@@ -2578,6 +2575,23 @@
             }
           }
         }
+      },
+      "careerPath": {
+        "FIELDS": {
+          "class": {
+            "label": "Класс"
+          }
+        }
+      },
+      "careerTier": {
+        "FIELDS": {
+          "name": {
+            "label": "Название"
+          },
+          "level": {
+            "label": "Уровень"
+          }
+        }
       }
     },
 
@@ -2592,7 +2606,127 @@
             "label": "Зона попадания"
           }
         }
+      },
+      "Spend": {
+        "FIELDS": {
+          "momentum": {
+            "label": "Трата импульса"
+          },
+          "advantage": {
+            "label": "Трата преимущества"
+          }
+        }
+      },
+      "Test": {
+        "FIELDS": {
+          "self": {
+            "characteristic.label": "Характеристика",
+            "skill.label": "Навык",
+            "difficulty.label": "Сложность"
+          },
+          "target": {
+            "characteristic.label": "Характеристика",
+            "skill.label": "Навык",
+            "difficulty.label": "Сложность"
+          }
+        }
       }
+    }
+  },
+  "TYPES.Item.careerPath": "Карьерный путь",
+  "SHEETS.Item.careerPath": "Бланк карьерного пути",
+  "RestRecoverHealed": "<strong>{actor}</strong> восстанавливает здоровье: {amount}.",
+  "Healing": "Исцеление",
+  "BREAKDOWN.Attack": "Атака",
+  "BREAKDOWN.DefenderSL": "УУ защитника",
+  "DIALOG.Damage": "Урон",
+  "DIALOG.AdvancementNote": "<strong>Примечание</strong>: развитие, выполненное таким способом, НЕ учитывается в карьере.",
+  "DIALOG.Advantage": "Преимущество",
+  "DIALOG.Disadvantage": "Помеха",
+  "DIALOG.Normal": "Обычный бросок",
+  "DIALOG.SurplusAdvantageTT": "Избыточное преимущество",
+  "DIALOG.SurplusDisadvantageTT": "Избыточная помеха",
+  "DIALOG.SL": "УУ",
+  "DIALOG.MultipleActiveTokens": "У этого актёра несколько токенов на текущей сцене. Дистанция может рассчитываться не от того токена, который вам нужен.",
+  "CHAT.Advantage": "Преимущество",
+  "CHAT.Disadvantage": "Помеха",
+  "CHAT.ApplyHealing": "Применить исцеление",
+  "CHAT.HealingApplied": "Исцеление применено: {actor}.",
+  "CHAT.CriticalDamageLabel": "Критический урон",
+  "CHAT.TotalPowerLabel": "Всплеск энергии",
+  "CHAT.UnstoppableForceLabel": "Неотвратимая мощь",
+  "CHAT.CriticalCasting": "Удачное сотворение",
+  "CHAT.TestModifiers.MovedThisRound": "Стрельба в раунде, в котором вы также используете движение",
+  "ErrorHealingAlreadyApplied": "Исцеление от этой проверки уже применено: {actor}.",
+  "ErrorHealingPermission": "У вас нет прав на исцеление этого актёра: {actor}.",
+  "WFRP4E.ConditionName.Besmirched": "Запятнан",
+  "NAME.Momentum": "Импульс",
+  "PROPERTY.Parry": "Парирующее",
+  "PROPERTY.Inflict": "Накладывающее",
+  "CHATOPT.Unreverse": "Отменить переворот броска",
+  "CHATOPT.Reverse": "Перевернуть бросок",
+  "5e": {
+    "DIFFICULTY.VEasy": "Элементарная (+6 УУ)",
+    "DIFFICULTY.Easy": "Лёгкая (+4 УУ)",
+    "DIFFICULTY.Average": "Заурядная (+2 УУ)",
+    "DIFFICULTY.Challenging": "Серьёзная (+0 УУ)",
+    "DIFFICULTY.Difficult": "Трудная (-1 УУ)",
+    "DIFFICULTY.Hard": "Тяжёлая (-2 УУ)",
+    "DIFFICULTY.VHard": "Безумная (-3 УУ)",
+    "DIFFICULTY.Futile": "Тщетная (-4 УУ)",
+    "DIFFICULTY.Impossible": "Отчаянная (-50)",
+    "MagicWind": {
+      "Aqshy": "Акши",
+      "Azyr": "Азир",
+      "Chamon": "Шамон",
+      "Dhar": "Дхар",
+      "Ghur": "Гарр",
+      "Ghyran": "Гайран",
+      "Hysh": "Хиш",
+      "Magick": "Магия",
+      "Qhaysh": "Кхаиш",
+      "Shyish": "Шаиш",
+      "Skaven": "Скавены",
+      "Ulgu": "Улгу",
+      "Waaagh!": "Вааагх!"
+    },
+    "Dialog": {
+      "Modifier": {
+        "CalledShot": "Точная атака",
+        "UsingOffhand": "Неосновная рука",
+        "Charging": "Атака с разгона",
+        "Moved": "Движение перед стрельбой",
+        "Extreme": "Предельная дистанция",
+        "Long": "Дальняя дистанция",
+        "Short": "Короткая дистанция",
+        "PointBlank": "Ближняя дистанция",
+        "Shorter": "Защита от более короткого оружия",
+        "TargetTiny": "Цель крохотного размера",
+        "TargetMonstrous": "Цель чудовищного размера",
+        "TargetSmaller": "Цель меньше",
+        "TargetLarger": "Цель больше"
+      }
+    },
+    "OvercastValue": "Значение избытка",
+    "InitialValue": "Начальное значение",
+    "OvercastProperty": "Свойство",
+    "SETTINGS": {
+      "Tests": "Проверки",
+      "CareerAdvancement": "Развитие карьеры",
+      "AdvancementCosts": "Стоимость развития",
+      "ArmourCriticals": "Броня и травмы",
+      "DarkDeals": "Сделки с тьмой",
+      "ResilienceResolve": "Упорство и решимость",
+      "Ambitions": "Амбиции"
+    },
+    "Advancement": {
+      "Characteristic": "Развитие: {characteristic} ({value})",
+      "Skill": "Развитие: {skill} ({value})",
+      "Talent": "Получен талант: {talent}"
+    },
+    "Warning": {
+      "CareerCreated": "Предметы «Карьера» нельзя использовать, когда включены правила <strong>развития карьеры 5e</strong> (используйте предметы <strong>«Карьерный путь»</strong>).",
+      "CareerPathCreated": "Предметы «Карьерный путь» нельзя использовать, когда правила <strong>развития карьеры 5e</strong> отключены (используйте предметы <strong>«Карьера»</strong>)."
     }
   }
 }

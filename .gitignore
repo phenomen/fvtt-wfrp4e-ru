@@ -130,6 +130,9 @@ dist
 ru-wfrp4e/
 ru-wfrp4e.zip
 scripts/source/
+
+# English text of premium modules, never commit (bun run translate:extract)
+translate/
 scripts/packed.js
 src/scripts.js
 example/

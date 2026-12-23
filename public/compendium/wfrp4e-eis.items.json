@@ -98,11 +98,11 @@
     },
     "Pneumonia": {
       "name": "Пневмония",
-      "description": "<p>.</p>\n<p>Персонаж с Пневмонией должен совершать <strong>Сложную (+0) проверку Стойкости</strong> каждый день, когда он испытывает неудобство, отправляясь в путешествие, участвуя в сражении или совершает другую физическую активность. Провал проверки приводит к тому что Лихорадка становится Серьезной. Пока действует Симптом @Symptom[Лихорадка(Серьезный)] проверку необходимо совершать каждый день, в противном же случае также развивается симптом @Symptom[Летальный исход].</p>",
-      "contraction": "See Common Cold",
-      "symptoms": "Coughs and Sneezes, Fever, Malaise",
+      "description": "<p>.</p>\n<p>Персонаж с Пневмонией должен совершать <strong>Сложную (+0) проверку Стойкости</strong> каждый день, когда он испытывает неудобство, отправляясь в путешествие, участвуя в сражении или совершает другую физическую активность. Провал проверки приводит к тому что жар становится очень сильным. Пока действует Симптом @Symptom[Жар (очень сильный)] проверку необходимо совершать каждый день, в противном же случае также развивается симптом @Symptom[Летальный исход].</p>",
+      "contraction": "См. «Простуда».",
+      "symptoms": "Жар, Слабость, Чихание и кашель",
       "permanent": "",
-      "incubationValue": "Instantaneous"
+      "incubationValue": "отсутствует"
     },
     "Absorb": {
       "name": "Поглощение",
@@ -124,16 +124,16 @@
     "Common Cold": {
       "name": "Простуда",
       "description": "<p>Сезонная, как осенний листопад, простуда всё-же является вечным бичом Старого Света. Начинаясь с чихания и покашливания, она имеет все шансы усугубиться, если не попытаться это предотвратить. У каждого старика в Империи есть свой набор надёжнейших дедовских средств от простуды, а также несколько историй, как она проводила их друзей и близких в Сады Морра.</p>\n<p>Персонажи с простудой, снова пострадав от непогоды в дождь или снегопад, продолжительность заболевания увеличивается на [[/r 1d10]] дней. Если персонаж более простудой больше 14 дней, она перерастает в Пневмонию.</p>\n",
-      "contraction": "If you fail a Challenging (+0) Endurance Test when exposed to the elements, or when an infected person sneezes or coughs in your immediate vicinity.",
-      "symptoms": "Coughs and Sneezes, Malaise",
+      "contraction": "При провале проверки стойкости (+0), если персонаж пострадал от непогоды или если рядом с ним чихает либо кашляет заражённый.",
+      "symptoms": "Слабость, Чихание и кашель",
       "permanent": "",
       "incubationValue": "20+4d10"
     },
     "Purple Brain Fever": {
       "name": "Пурпурный менингит",
       "description": "<p>Пурпурный менингит - страшная болезнь. Голова раздувается до ужасающих размеров и сопровождается приступами лихорадки и бреда. Лицо приобретает ужасающий сливовый оттенок, глаза лезут из орбит, а язык распухает, занимая весь рот и даже больше. Смерть обычно наступает в течение недели.</p>",
-      "contraction": "If you fail an <b>Average (+20) Endurance</b> Test when physical contact is made with an infected individual (at a rate of 1 Test per hour of exposure).",
-      "symptoms": "Blight, Convulsions, Delirium, Fever (Severe), Lingering (Challenging), Swelling (face and head).",
+      "contraction": "При провале проверки <b>стойкости (+20)</b> после физического контакта с заражённым (одна проверка за каждый час контакта).",
+      "symptoms": "Делирий, Жар (очень сильный), Летальный исход, Осложнения (+0), Отёк (лицо и голова), Судороги",
       "permanent": "",
       "incubationValue": "1d10"
     },
@@ -163,7 +163,8 @@
     },
     "Aethyric Leak": {
       "name": "Эфирная утечка",
-      "description": "<p>Персонаж получает талант @UUID[Compendium.wfrp4e-core.items.qdMbxW09FUoYBzmB]{Ведьма!}</p>"
+      "description": "<p>Персонаж получает талант @UUID[Compendium.wfrp4e-core.items.qdMbxW09FUoYBzmB]{Ведьма!}</p>",
+      "modifier": "–5 к харизме, –5 к интеллекту"
     },
     "Animalistic Legs": {
       "name": "Звериные ноги",
@@ -175,7 +176,8 @@
     },
     "Beacon of Corruption": {
       "name": "Маяк искажения",
-      "description": "<p> Каждый раз когда персонаж подвергается воздействию психической особенности он получает черту @UUID[Compendium.wfrp4e-core.items.xsGbDFqK2qh7lsIj]{источник скверны} (слабый).</p>"
+      "description": "<p> Каждый раз когда персонаж подвергается воздействию психической особенности он получает черту @UUID[Compendium.wfrp4e-core.items.xsGbDFqK2qh7lsIj]{источник скверны} (слабый).</p>",
+      "modifier": "–10 к харизме"
     },
     "Beaked Face": {
       "name": "Клюв",
@@ -199,7 +201,8 @@
     },
     "Beyond Pain": {
       "name": "За пределами боли",
-      "description": "<p>Персонаж получает черту @UUID[Compendium.wfrp4e-core.items.wMwSRDmgiF2IdCJr]{невосприимчивость к боли}</p>"
+      "description": "<p>Персонаж получает черту @UUID[Compendium.wfrp4e-core.items.wMwSRDmgiF2IdCJr]{невосприимчивость к боли}</p>",
+      "modifier": "–20 к инициативе, –20 к интеллекту"
     },
     "Big Ears": {
       "name": "Большие уши",
@@ -215,7 +218,8 @@
     },
     "Blasphemous Soul": {
       "name": "Богохульная душа",
-      "description": "<p>Персонаж получает @UUID[Compendium.wfrp4e-core.items.aE3pyW20Orvdjzj0]{ненависть (религия)}</p>"
+      "description": "<p>Персонаж получает @UUID[Compendium.wfrp4e-core.items.aE3pyW20Orvdjzj0]{ненависть (религия)}</p>",
+      "modifier": "+10 к силе воли"
     },
     "Blast of Corruption (Tzeentch)": {
       "name": "Взрыв скверны (Тзинч)",
@@ -343,7 +347,8 @@
     },
     "Fantasist": {
       "name": "Рассеянная мечтательность",
-      "description": " "
+      "description": " ",
+      "modifier": "–5 к инициативе, –5 к силе воли"
     },
     "Fitful Hatred": {
       "name": "Порывистая ненависть",
@@ -399,7 +404,7 @@
     },
     "Hounds of Despair": {
       "name": "Гончие отчаяния",
-      "description": "<p>Персонаж получает @Symptom[слабость] на [[/r 1d10]] часов, если он проваливает проверку, связанную с силой воли</p>"
+      "description": "<p>Персонаж получает @Symptom[Слабость]{слабость} на [[/r 1d10]] часов, если он проваливает проверку, связанную с силой воли</p>"
     },
     "Hurried Masochism": {
       "name": "Поспешный мазохизм",
@@ -423,7 +428,7 @@
     },
     "Lingering Foulness": {
       "name": "Несмываемая грязь",
-      "description": "<p>Персонаж получает @Symptom[Nausea]{тошноту} на [[/r 1d10]] часов после контакта с грязью</p>"
+      "description": "<p>Персонаж получает @Symptom[Тошнота]{тошноту} на [[/r 1d10]] часов после контакта с грязью</p>"
     },
     "Lolling Tongue": {
       "name": "Длинный язык",
@@ -451,11 +456,13 @@
     },
     "Mindless Wandering": {
       "name": "Безумное блуждание",
-      "description": "<p>Персонаж получает черту @UUID[Compendium.wfrp4e-core.items.9GNpAqgsKzxZKJpp]{безмозглый}, когда находится в одиночестве</p>"
+      "description": "<p>Персонаж получает черту @UUID[Compendium.wfrp4e-core.items.9GNpAqgsKzxZKJpp]{безмозглый}, когда находится в одиночестве</p>",
+      "modifier": "–10 к интеллекту, +10 к силе воли"
     },
     "Monstrous Paranoia": {
       "name": "Чудовищная паранойа",
-      "description": "<p>Персонаж получает черту @UUID[Compendium.wfrp4e-core.items.IPKRMGry6WotuS1G]{пугливость}</p>"
+      "description": "<p>Персонаж получает черту @UUID[Compendium.wfrp4e-core.items.IPKRMGry6WotuS1G]{пугливость}</p>",
+      "modifier": "+10 к инициативе"
     },
     "Multiple Arms": {
       "name": "Дополнительные руки",
@@ -479,7 +486,8 @@
     },
     "Panicked Urgency": {
       "name": "Настойчивая паника",
-      "description": " "
+      "description": " ",
+      "modifier": "–10 к силе воли, +10 к проворству"
     },
     "Patchy Feathers": {
       "name": "Пучки перьев",
@@ -559,7 +567,7 @@
     },
     "Soul Sickness": {
       "name": "Душевнобольной",
-      "description": "<p>Персонаж получает @Symptom[Convulsions]{судороги} на [[/r 1d10]] часов, если проваливает проверку связанную с силой воли</p>"
+      "description": "<p>Персонаж получает @Symptom[Судороги]{судороги} на [[/r 1d10]] часов, если проваливает проверку связанную с силой воли</p>"
     },
     "Spiked Skin": {
       "name": "Шипастая кожа",
@@ -595,7 +603,8 @@
     },
     "Thrill Seeker": {
       "name": "Любитель острых ощущений",
-      "description": " "
+      "description": " ",
+      "modifier": "+10 к силе воли, –10 к инициативе"
     },
     "Transformation of Tzeentch": {
       "name": "Преображение Тзинча",

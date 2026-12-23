@@ -3,7 +3,149 @@
   "entries": {
     "Career - Wood Elf (Toriour)": {
       "name": "Карьера - Лесной эльф (ториур)",
-      "description": " "
+      "description": " ",
+      "results": {
+        "1-2": {
+          "name": "Аптекарь",
+          "description": "<p>@UUID[Compendium.wfrp4e-core.journals.wczCPcuHT4VQDLpL.JournalEntryPage.86gkaanqt19xYCRa]{Аптекарь}</p>"
+        },
+        "3-6": {
+          "name": "Законник",
+          "description": "<p>@UUID[Compendium.wfrp4e-core.journals.wczCPcuHT4VQDLpL.JournalEntryPage.uIKbkjQpNUCGIQRv]{Законник}</p>"
+        },
+        "7-8": {
+          "name": "Врач",
+          "description": "<p>@UUID[Compendium.wfrp4e-core.journals.wczCPcuHT4VQDLpL.JournalEntryPage.Mn7w0SSGfN7cu7gQ]{Врач}</p>"
+        },
+        "9-12": {
+          "name": "Учёный",
+          "description": "<p>@UUID[Compendium.wfrp4e-core.journals.wczCPcuHT4VQDLpL.JournalEntryPage.CmiCNv8YlslFqRqy]{Учёный}</p>"
+        },
+        "13-16": {
+          "name": "Маг",
+          "description": "<p>@UUID[Compendium.wfrp4e-core.journals.wczCPcuHT4VQDLpL.JournalEntryPage.PKm1L6yjZ4PH0JJG]{Маг}</p>"
+        },
+        "17-19": {
+          "name": "Ремесленник",
+          "description": "<p>@UUID[Compendium.wfrp4e-core.journals.wczCPcuHT4VQDLpL.JournalEntryPage.GWrZq3xoRSsDnQe0]{Ремесленник}</p>"
+        },
+        "20-21": {
+          "name": "Следователь",
+          "description": "<p>@UUID[Compendium.wfrp4e-core.journals.wczCPcuHT4VQDLpL.JournalEntryPage.zLWmjUbUdAOfiV3F]{Следователь}</p>"
+        },
+        "22-26": {
+          "name": "Купец",
+          "description": "<p>@UUID[Compendium.wfrp4e-core.journals.wczCPcuHT4VQDLpL.JournalEntryPage.h7GdfctKdjWL0Ejp]{Купец}</p>"
+        },
+        "27-28": {
+          "name": "Горожанин",
+          "description": "<p>@UUID[Compendium.wfrp4e-core.journals.wczCPcuHT4VQDLpL.JournalEntryPage.XHYgf5oEwIeCEVNM]{Горожанин}</p>"
+        },
+        "29-29": {
+          "name": "Городской стражник",
+          "description": "<p>@UUID[Compendium.wfrp4e-core.journals.wczCPcuHT4VQDLpL.JournalEntryPage.N02cjJdNWPdc4PUS]{Городской стражник}</p>"
+        },
+        "30-31": {
+          "name": "Советник",
+          "description": "<p>@UUID[Compendium.wfrp4e-core.journals.wczCPcuHT4VQDLpL.JournalEntryPage.pwth0cd20Vdp0B9G]{Советник}</p>"
+        },
+        "32-32": {
+          "name": "Художник",
+          "description": "<p>@UUID[Compendium.wfrp4e-core.journals.wczCPcuHT4VQDLpL.JournalEntryPage.u9sso2ox8BNznmy4]{Художник}</p>"
+        },
+        "33-34": {
+          "name": "Дуэлянт",
+          "description": "<p>@UUID[Compendium.wfrp4e-core.journals.wczCPcuHT4VQDLpL.JournalEntryPage.3r4A1DOiF3laRWvq]{Дуэлянт}</p>"
+        },
+        "35-37": {
+          "name": "Эмиссар",
+          "description": "<p>@UUID[Compendium.wfrp4e-core.journals.wczCPcuHT4VQDLpL.JournalEntryPage.0t9wtjQIoOofh8nO]{Эмиссар}</p>"
+        },
+        "38-40": {
+          "name": "Дворянин",
+          "description": "<p>@UUID[Compendium.wfrp4e-core.journals.wczCPcuHT4VQDLpL.JournalEntryPage.t41abSTLeMAdLiWS]{Дворянин}</p>"
+        },
+        "41-43": {
+          "name": "Шпион",
+          "description": "<p>@UUID[Compendium.wfrp4e-core.journals.wczCPcuHT4VQDLpL.JournalEntryPage.ssJHG82vEHHRoAUF]{Шпион}</p>"
+        },
+        "44-45": {
+          "name": "Смотритель",
+          "description": "<p>@UUID[Compendium.wfrp4e-core.journals.wczCPcuHT4VQDLpL.JournalEntryPage.wbqpqbFoSnvoZ53j]{Смотритель}</p>"
+        },
+        "46-47": {
+          "name": "Травник",
+          "description": "<p>@UUID[Compendium.wfrp4e-core.journals.wczCPcuHT4VQDLpL.JournalEntryPage.fTqkgehpmxk7kVT6]{Травник}</p>"
+        },
+        "48-50": {
+          "name": "Охотник",
+          "description": "<p>@UUID[Compendium.wfrp4e-core.journals.wczCPcuHT4VQDLpL.JournalEntryPage.T6c9MttfG0Fj4nDm]{Охотник}</p>"
+        },
+        "51-56": {
+          "name": "Разведчик",
+          "description": "<p>@UUID[Compendium.wfrp4e-core.journals.wczCPcuHT4VQDLpL.JournalEntryPage.HSoeyY2cbQAndBFk]{Разведчик}</p>"
+        },
+        "57-59": {
+          "name": "Охотник за головами",
+          "description": "<p>@UUID[Compendium.wfrp4e-core.journals.wczCPcuHT4VQDLpL.JournalEntryPage.orZTfdJCm6OnUktl]{Охотник за головами}</p>"
+        },
+        "60-62": {
+          "name": "Артист",
+          "description": "<p>@UUID[Compendium.wfrp4e-core.journals.wczCPcuHT4VQDLpL.JournalEntryPage.5nIDu8oyFVShLqne]{Артист}</p>"
+        },
+        "63-63": {
+          "name": "Посыльный",
+          "description": "<p>@UUID[Compendium.wfrp4e-core.journals.wczCPcuHT4VQDLpL.JournalEntryPage.9XoJinyH6CsOcJ1h]{Посыльный}</p>"
+        },
+        "64-64": {
+          "name": "Лодочник",
+          "description": "<p>@UUID[Compendium.wfrp4e-core.journals.wczCPcuHT4VQDLpL.JournalEntryPage.Rk1V9EvtZ0p5Qhwr]{Лодочник}</p>"
+        },
+        "65-79": {
+          "name": "Моряк",
+          "description": "<p>@UUID[Compendium.wfrp4e-core.journals.wczCPcuHT4VQDLpL.JournalEntryPage.XyM54Ue5w1WuCaBD]{Моряк}</p>"
+        },
+        "80-80": {
+          "name": "Контрабандист",
+          "description": "<p>@UUID[Compendium.wfrp4e-core.journals.wczCPcuHT4VQDLpL.JournalEntryPage.FqhOxcvai4ROvhXB]{Контрабандист}</p>"
+        },
+        "81-82": {
+          "name": "Пройдоха",
+          "description": "<p>@UUID[Compendium.wfrp4e-core.journals.wczCPcuHT4VQDLpL.JournalEntryPage.WmXiUhsOHIJia8OM]{Пройдоха}</p>"
+        },
+        "83-85": {
+          "name": "Шарлатан",
+          "description": "<p>@UUID[Compendium.wfrp4e-core.journals.wczCPcuHT4VQDLpL.JournalEntryPage.Eg5D2UI3U4SAHnuU]{Шарлатан}</p>"
+        },
+        "86-88": {
+          "name": "Разбойник",
+          "description": "<p>@UUID[Compendium.wfrp4e-core.journals.wczCPcuHT4VQDLpL.JournalEntryPage.SrqxyWytyki4WYgC]{Разбойник}</p>"
+        },
+        "89-92": {
+          "name": "Кавалерист",
+          "description": "<p>@UUID[Compendium.wfrp4e-core.journals.wczCPcuHT4VQDLpL.JournalEntryPage.ArFOfnzJkToXBJBF]{Кавалерист}</p>"
+        },
+        "93-94": {
+          "name": "Охранник",
+          "description": "<p>@UUID[Compendium.wfrp4e-core.journals.wczCPcuHT4VQDLpL.JournalEntryPage.HndWncfaHb0nzNUq]{Охранник}</p>"
+        },
+        "95-95": {
+          "name": "Рыцарь",
+          "description": "<p>@UUID[Compendium.wfrp4e-core.journals.wczCPcuHT4VQDLpL.JournalEntryPage.L3YNSsFKnqrqcmTn]{Рыцарь}</p>"
+        },
+        "96-97": {
+          "name": "Гладиатор",
+          "description": "<p>@UUID[Compendium.wfrp4e-core.journals.wczCPcuHT4VQDLpL.JournalEntryPage.EELJsJuoDVxiRu9e]{Гладиатор}</p>"
+        },
+        "98-98": {
+          "name": "Негодяй",
+          "description": "<p>@UUID[Compendium.wfrp4e-core.journals.wczCPcuHT4VQDLpL.JournalEntryPage.cXOl6phkTrPcUmwC]{Негодяй}</p>"
+        },
+        "99-100": {
+          "name": "Солдат",
+          "description": "<p>@UUID[Compendium.wfrp4e-core.journals.wczCPcuHT4VQDLpL.JournalEntryPage.1OTZ386bMWJ6wfzX]{Солдат}</p>"
+        }
+      }
     },
     "Random Euphemisms - Noun": {
       "name": "Случайные эвфемизы - Существительное",

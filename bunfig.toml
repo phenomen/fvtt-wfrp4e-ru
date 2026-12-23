@@ -4,10 +4,16 @@ quoteProps = "consistent"
 singleAttributePerLine = true
 endOfLine = "lf"
 # Effect scripts are fetched from the WFRP4e system (bun run fetch-scripts).
-ignorePatterns = ["scripts/source/", "scripts/translation.js", "compile_scripts.ts"]
+ignorePatterns = ["translate/", "scripts/source/", "scripts/translation.js", "compile_scripts.ts"]
 
 [lint]
-ignorePatterns = ["public/", "scripts/source/", "scripts/translation.js", "compile_scripts.ts"]
+ignorePatterns = [
+  "public/",
+  "translate/",
+  "scripts/source/",
+  "scripts/translation.js",
+  "compile_scripts.ts",
+]
 
 [lint.categories]
 correctness = "error"

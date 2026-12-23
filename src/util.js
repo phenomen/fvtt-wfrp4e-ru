@@ -3,7 +3,7 @@ export function setupBabele(dir) {
     game.babele.register({
       module: "ru-wfrp4e",
       lang: "ru",
-      dir: dir,
+      dir,
     });
   } else {
     new Dialog({
@@ -41,4 +41,21 @@ export function parseParentheses(str) {
   }
 
   return { main: str.trim(), sub: null };
+}
+
+// Symptom scripts look for the English severity in the effect name.
+export function localizeSymptomSeverity(effect) {
+  for (const data of effect.system?.scriptData ?? []) {
+    data.script = data.script
+      ?.replaceAll(
+        'this.effect.name.includes("Moderate")',
+        "/Moderate|вероятн|(?<!очень )сильн/.test(this.effect.name)",
+      )
+      .replaceAll(
+        'this.effect.name.includes("Severe")',
+        "/Severe|очень сильн/.test(this.effect.name)",
+      );
+  }
+
+  return effect;
 }
