@@ -9,7 +9,7 @@
     "translate:apply": "bun scripts/translate.js apply",
     "format": "bun fmt",
     "lint": "bun lint",
-    "fix": "bun fmt && bun lint --fix",
+    "fix": "bun lint --fix && bun fmt",
     "prepare": "bun scripts/install-hooks.js"
   },
   "devDependencies": {
