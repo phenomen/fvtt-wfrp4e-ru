@@ -1,1 +1,0 @@
-args.item.system.damage.value += `+ ${this.actor.system.characteristics.fel.bonus}`;

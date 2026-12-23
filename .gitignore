@@ -129,6 +129,7 @@ dist
 # compiled
 ru-wfrp4e/
 ru-wfrp4e.zip
-scripts/
+scripts/source/
+scripts/packed.js
 src/scripts.js
 example/
